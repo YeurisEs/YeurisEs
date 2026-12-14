@@ -14,10 +14,10 @@ I'm building my career in software development, with a focus on backend engineer
 
 | Project | Engineering focus |
 | --- | --- |
-| Appointment Booking API | Round-robin scheduling, conflict prevention, idempotent requests, SQLite transactions, and HTTP testing. |
-| Contractor Lead Generation Platform | Responsive questionnaires, server-side validation, error recovery, and consent-aware measurement. |
+| [Appointment Booking API](https://github.com/YeurisEs/appointment-booking-api) | Round-robin scheduling, conflict prevention, idempotent requests, SQLite transactions, and HTTP testing. |
+| [Contractor Lead Generation Platform](https://github.com/YeurisEs/contractor-lead-generation-platform) | Responsive questionnaires, server-side validation, error recovery, and consent-aware measurement. |
 
-These independent portfolio demonstrations are inspired by real business projects I helped coordinate. The repositories are currently private while I complete the publication review.
+These independent portfolio demonstrations are inspired by real business projects I helped coordinate. Both repositories are public and include runnable examples, automated tests, and engineering case studies.
 
 ## How I work
 
